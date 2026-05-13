@@ -1,75 +1,65 @@
-# React + TypeScript + Vite
+# CineSoilerS
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplicación e-commerce básica desarrollada con React, TypeScript y Vite.
 
-Currently, two official plugins are available:
+## Evidencias del proyecto
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+### 1. Servidor Vite levantado
 
-## React Compiler
+![Servidor Vite](docs/img/01-servidor-vite.png)
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+---
 
-Note: This will impact Vite dev & build performances.
+### 2. Página inicial de Vite
 
-## Expanding the ESLint configuration
+![Página inicial Vite](docs/img/02-pagina-inicial-vite.png)
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+---
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+### 3. Cambio de nombre a CineSoilerS
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+![Cambio de nombre CineSoilerS](docs/img/03-cambio-nombre-cinesoilers.png)
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+---
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+### 4. Proyecto sin CSS inicial
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+![Proyecto sin CSS inicial](docs/img/04-sin-css.png)
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+---
+
+### 5. Carpeta Components creada
+
+![Carpeta Components](docs/img/05-Components.png)
+
+---
+
+## Evidencias adicionales
+
+### 6. Evidencia laboratorio 1
+
+![Evidencia laboratorio 1](docs/img/c01-lab.png)
+
+---
+
+### 7. Evidencia laboratorio 2
+
+![Evidencia laboratorio 2](docs/img/c02-lab9.png)
+
+---
+
+### 8. Evidencia laboratorio 3
+
+![Evidencia laboratorio 3](docs/img/c03-lab9.png)
+
+---
+
+### 9. Evidencia laboratorio 4
+
+![Evidencia laboratorio 4](docs/img/c04-lab9.png)
+
+---
+
+### 10. Evidencia laboratorio 5
+
+![Evidencia laboratorio 5](docs/img/c05-lab9.png)
